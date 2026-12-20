@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:35:55Z",
+ "actualizado": "2026-12-20T23:59:02Z",
  "repo": "marzarq/alpleno-banco",
  "release_tag": "banco-clips",
  "nota": "Espejo público de los clips redistribuibles del banco de Al Pleno. Pixabay, Pexels y clips institucionales siguen solo en el banco privado.",
@@ -165,6 +165,38 @@
    "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-justicia-leyes-broll-5-20261220.mp4",
    "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-justicia-leyes-broll-5-20261220.jpg",
    "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-justicia-leyes-broll-5-20261220.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-justicia-leyes-broll-5-20261220.jpg"
+  },
+  {
+   "id": "clip-madrid-instituciones-broll-4-20261220",
+   "categoria": "instituciones",
+   "temas": [
+    "madrid",
+    "instituciones"
+   ],
+   "titulo": "Puerta del Sol, 2012.webm",
+   "emisor": "Wikimedia Commons",
+   "autor": "Draceane",
+   "fecha": "2012-10-01",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credito": "Imágenes: Wikimedia Commons (2012-10-01) · CC BY-SA 4.0",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol,_2012.webm",
+   "con_audio": false,
+   "duracion_s": 16.0,
+   "ancho": 1280,
+   "alto": 720,
+   "archivo_mp4": "clip-madrid-instituciones-broll-4-20261220.mp4",
+   "archivo_jpg": "clip-madrid-instituciones-broll-4-20261220.jpg",
+   "revisado_gemini": true,
+   "resumen_visual": "Plano general de la Puerta del Sol en Madrid con peatones caminando y edificios históricos de fondo.",
+   "para_que_sirve": "Plano de recurso para noticias sobre actualidad en Madrid, turismo, movilidad urbana o eventos en el centro de la capital.",
+   "uso_sugerido": "recurso-video",
+   "usado": false,
+   "descartado": false,
+   "alta": "2026-12-20",
+   "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261220.mp4",
+   "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261220.jpg",
+   "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261220.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261220.jpg"
   }
  ]
 }
