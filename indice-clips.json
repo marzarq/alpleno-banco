@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:26:50Z",
+ "actualizado": "2026-12-21T19:27:14Z",
  "repo": "marzarq/alpleno-banco",
  "release_tag": "banco-clips",
  "nota": "Espejo público de los clips redistribuibles del banco de Al Pleno. Pixabay, Pexels y clips institucionales siguen solo en el banco privado.",
@@ -225,6 +225,37 @@
    "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-empleo-pensiones-broll-4-20261221.mp4",
    "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-empleo-pensiones-broll-4-20261221.jpg",
    "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-empleo-pensiones-broll-4-20261221.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-empleo-pensiones-broll-4-20261221.jpg"
+  },
+  {
+   "id": "clip-madrid-instituciones-broll-2-20261221",
+   "categoria": "instituciones",
+   "temas": [
+    "instituciones"
+   ],
+   "titulo": "Musica en la Puerta del Sol.webm",
+   "emisor": "Wikimedia Commons",
+   "autor": "Nicolas Vigier",
+   "fecha": "2018-06-22",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "credito": "Imágenes: Wikimedia Commons (2018-06-22) · CC0",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Musica_en_la_Puerta_del_Sol.webm",
+   "con_audio": false,
+   "duracion_s": 16.02,
+   "ancho": 960,
+   "alto": 540,
+   "archivo_mp4": "clip-madrid-instituciones-broll-2-20261221.mp4",
+   "archivo_jpg": "clip-madrid-instituciones-broll-2-20261221.jpg",
+   "revisado_gemini": false,
+   "resumen_visual": "",
+   "para_que_sirve": "",
+   "uso_sugerido": "ambos",
+   "usado": false,
+   "descartado": false,
+   "alta": "2026-12-21",
+   "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-2-20261221.mp4",
+   "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-2-20261221.jpg",
+   "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-2-20261221.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-2-20261221.jpg"
   }
  ]
 }
