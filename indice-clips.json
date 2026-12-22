@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:18:16Z",
+ "actualizado": "2026-12-22T01:46:08Z",
  "repo": "marzarq/alpleno-banco",
  "release_tag": "banco-clips",
  "nota": "Espejo público de los clips redistribuibles del banco de Al Pleno. Pixabay, Pexels y clips institucionales siguen solo en el banco privado.",
@@ -288,6 +288,38 @@
    "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261221.mp4",
    "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261221.jpg",
    "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261221.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-madrid-instituciones-broll-4-20261221.jpg"
+  },
+  {
+   "id": "clip-transporte-trenes-broll-3-20261222",
+   "categoria": "transporte",
+   "temas": [
+    "transporte",
+    "madrid"
+   ],
+   "titulo": "Tren de la serie 3000 de Metro de Madrid en Empalme.webm",
+   "emisor": "Wikimedia Commons",
+   "autor": "Monotensión",
+   "fecha": "2024-06-19",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credito": "Imágenes: Wikimedia Commons (2024-06-19) · CC BY-SA 4.0",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Tren_de_la_serie_3000_de_Metro_de_Madrid_en_Empalme.webm",
+   "con_audio": false,
+   "duracion_s": 16.0,
+   "ancho": 1280,
+   "alto": 720,
+   "archivo_mp4": "clip-transporte-trenes-broll-3-20261222.mp4",
+   "archivo_jpg": "clip-transporte-trenes-broll-3-20261222.jpg",
+   "revisado_gemini": true,
+   "resumen_visual": "Tren de Metro de Madrid entrando en una estación al aire libre durante el día.",
+   "para_que_sirve": "Recurso visual para noticias sobre transporte público, movilidad urbana o incidencias en la red de metro.",
+   "uso_sugerido": "recurso-video",
+   "usado": false,
+   "descartado": false,
+   "alta": "2026-12-22",
+   "url_mp4": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-transporte-trenes-broll-3-20261222.mp4",
+   "url_jpg": "https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-transporte-trenes-broll-3-20261222.jpg",
+   "comando_descarga": "curl -fsSL -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-transporte-trenes-broll-3-20261222.mp4 -O https://github.com/marzarq/alpleno-banco/releases/download/banco-clips/clip-transporte-trenes-broll-3-20261222.jpg"
   }
  ]
 }
